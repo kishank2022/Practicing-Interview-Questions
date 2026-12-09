@@ -8,6 +8,7 @@ public class InterviewQuestionsPracticeApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(InterviewQuestionsPracticeApplication.class, args);
+		System.out.println("Project is up and running");
 	}
 
 }
