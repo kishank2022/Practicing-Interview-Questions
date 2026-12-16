@@ -58,6 +58,7 @@ public class RemoveElementQ27 {
                 count++;
             }
         }
+        
 
         return count;
     }
