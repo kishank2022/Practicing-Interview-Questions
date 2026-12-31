@@ -111,8 +111,7 @@ public class StackProblemsConcepts {
         return result;
     }
 	
-	// Example 4: Next Greater Element, Problem: Given an array, find the next greater element for every element.
-	// Input - nums = [4, 5, 2, 10],   Output = [5, 10, 10, -1], 
+	// Example 4: Next Greater Element, Problem: Given an array, find the next greater element for every element. 	// Input - nums = [4, 5, 2, 10],   Output = [5, 10, 10, -1], 
 	public static void main(String[] args) {
 		
 	}
